@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.6 — the README says why
+
+- **README rewritten for someone who arrives from outside**: why measure (METR's 2026 update and its
+  transcript rule, linked), a quick start that works from a clone, the rule in five points, the method in five
+  rules, what an engine has to give Varco and that OpenSpec is the only one today. Field names, configuration
+  and the team install moved to a reference at the end. No change in the code.
+
 ## 0.10.5 — the repository as published
 
 - **README rewritten on the rule in force**: two counts, two thresholds, the question at close, the register as
