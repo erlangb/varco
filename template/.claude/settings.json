@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "varco": { "source": { "source": "directory", "path": "{{FRAMEWORK}}" } }
+  },
+  "enabledPlugins": { "varco@varco": true }
+}

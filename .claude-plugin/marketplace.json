@@ -1,0 +1,14 @@
+{
+  "name": "varco",
+  "owner": {
+    "name": "Daniele D'Angeli",
+    "url": "https://github.com/erlangb"
+  },
+  "plugins": [
+    {
+      "name": "varco",
+      "source": "./plugin",
+      "description": "Deliver a card with agents and measure what it cost: agent time and person time, kept separate. Three commands: card, go, close."
+    }
+  ]
+}

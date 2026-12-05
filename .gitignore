@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+__pycache__/
+Claude outputs/
+# A global gitignore may exclude these; the template must carry them
+!/template/.claude/
+!/template/CLAUDE.md
+probe.jsonl

@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+!.env.example
+# The process (.varco) is a repository of its own, nested here. No slash: in a worktree it is a symlink.
+.varco
+# Plans of big cards: local, never committed
+.plans/
+# Project settings ARE committed (they enable the varco plugin); local ones are not
+!.claude/
+.claude/settings.local.json
