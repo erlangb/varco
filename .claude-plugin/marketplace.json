@@ -8,7 +8,7 @@
     {
       "name": "varco",
       "source": "./plugin",
-      "description": "Deliver a card with agents and measure what it cost: agent time and person time, kept separate. Three commands: card, go, close."
+      "description": "Deliver a card with agents and measure what it cost: agent time and person time, kept separate. Commands: init, card, go, close."
     }
   ]
 }

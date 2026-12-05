@@ -24,16 +24,19 @@ does what a register cannot: it asks you.
 You need Claude Code with plugins, Python 3.9+ (standard library only), git, and the GitHub CLI `gh`,
 authenticated. The project needs a GitHub remote named `origin`.
 
-```bash
-git clone https://github.com/erlangb/varco
-varco/bin/varco-init.py ~/Projects/my-project
+In Claude Code, once:
+
+```
+/plugin marketplace add erlangb/varco
+/plugin install varco@varco
 ```
 
-On a repository that exists, the script adds `.varco/` and only the files that are missing; it never
-overwrites one, and commits nothing in your repository. On a folder that does not exist, it creates the project.
+Then, in the project: `/varco:init`. On a repository that exists it adds `.varco/` and only the files that
+are missing; it never overwrites one, and commits nothing in your repository. In an empty folder it creates
+the project. If the product already has code, it proposes the stack and its checks for `AGENTS.md` from what
+it reads; you correct them.
 
-Open the project in Claude Code, write what the product is in `.varco/STATUS.md` and your stack and its
-checks in `AGENTS.md`, then:
+Write what the product is in `.varco/STATUS.md`, then:
 
 | Command | Who decides | What happens | Ends with |
 |---|---|---|---|
@@ -115,7 +118,8 @@ watch_threshold: 5m
 engine: builtin        # builtin | openspec
 ```
 
-**For a team**, enable the plugin from GitHub in the project's `.claude/settings.json` instead of a local clone:
+**For a team**: `/varco:init` writes this in the project's `.claude/settings.json` (when the file is not there
+yet), so whoever opens the project is offered the plugin:
 
 ```json
 {
@@ -129,9 +133,8 @@ engine: builtin        # builtin | openspec
 ```
 plugin/hooks/record.py       the hook: one line per event, nothing of what was said
 plugin/scripts/timing.py     the time rule: pure functions over the register, copyable on its own
-plugin/                      skills card · go · close, agents backend · frontend · reviewer, scripts, board
-template/                    what varco-init adds to a project; .varco/ is a git repository of its own
-bin/varco-init.py            adds Varco to a project, or creates it
+plugin/                      skills init · card · go · close, agents backend · frontend · reviewer, scripts, board
+plugin/template/             what /varco:init adds to a project; .varco/ is a git repository of its own
 tests/                       python3 -m unittest discover tests
 ```
 

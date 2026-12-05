@@ -3,6 +3,6 @@
 __pycache__/
 Claude outputs/
 # A global gitignore may exclude these; the template must carry them
-!/template/.claude/
-!/template/CLAUDE.md
+!/plugin/template/.claude/
+!/plugin/template/CLAUDE.md
 probe.jsonl

@@ -1,6 +1,6 @@
 {
   "extraKnownMarketplaces": {
-    "varco": { "source": { "source": "directory", "path": "{{FRAMEWORK}}" } }
+    "varco": { "source": { "source": "github", "repo": "erlangb/varco" } }
   },
   "enabledPlugins": { "varco@varco": true }
 }

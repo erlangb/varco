@@ -26,7 +26,7 @@ def find_project():
                 print(f'· .varco linked back to the main checkout ({main})')
                 return top
         if os.path.dirname(p) == p:
-            sys.exit(f'✗ no Varco project in {start} or above (no .varco/). Add it with bin/varco-init.py')
+            sys.exit(f'✗ no Varco project in {start} or above (no .varco/). Add it with /varco:init')
         p = os.path.dirname(p)
 
 

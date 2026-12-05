@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.11.0 — `/varco:init`: no clone needed
+
+Evidence: installing from the marketplace gave the commands but no `.varco/`, so the hook recorded nothing and
+`/varco:card` stopped; the only way to create it was a script in a clone of this repository.
+
+- **`/varco:init`**, a skill of the plugin, does what `bin/varco-init.py` did, on the project Claude Code is in:
+  `.varco/` and only the missing files on a repository that exists, a new project with a first commit in an
+  empty folder. A folder with files and no git repository is refused. On a product with code it proposes the
+  empty `AGENTS.md` sections (stack, checks, zones) from what the repository shows; the person corrects them.
+- **The template moves into the plugin** (`plugin/template/`), since a plugin installed from the marketplace
+  carries only its own folder. `bin/` is gone.
+- **`.claude/settings.json` enables the plugin from `erlangb/varco` on GitHub**, no longer from the path of a
+  local clone: it can be committed and works for whoever opens the project.
+- Tests: `tests/test_init.py` (an existing repository, an empty folder, a folder with files and no git).
+
 ## 0.10.6 — the README says why
 
 - **README rewritten for someone who arrives from outside**: why measure (METR's 2026 update and its
